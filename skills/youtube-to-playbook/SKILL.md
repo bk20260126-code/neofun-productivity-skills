@@ -116,7 +116,7 @@ python3 scripts/vtt_to_timestamped.py \
 # [영상 제목] — Playbook
 > 출처: [URL] | 작성일: [DATE]
 
-## [섹션 1 제목] [[MM:SS](링크)]
+## [섹션 1 제목] [[MM:SS](https://youtu.be/VIDEO_ID?t=SECONDS)]
 
 **핵심 개념:** 한 줄 요약
 
